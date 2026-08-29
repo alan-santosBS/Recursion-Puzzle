@@ -4,12 +4,65 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Recursion Puzzle</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
-    <h1>Recursion Puzzle</h1>
-    <hr>
-    <p>
-        Um quebra-cabeça criado usando recursão em python
-    </p>
+    <main class="container">
+        <heder>
+            <h1>Recursion Puzzle</h1>
+            <hr>
+            <p>Um quebra-cabeça criado usando recursão em python</p>
+        </heder>
+
+        <section class="controles">
+            <input type="file" id="imagem" accept="image/*">
+            <button id="desmontar">Desmontar imagem</button>
+        </section>
+
+        <section class="jogo">
+
+            <div class="area-tabuleiro">
+
+                <h2>Tabuleiro</h2>
+
+                <div id="tabuleiro">
+
+                    <div class="espaco"></div>
+                    <div class="espaco"></div>
+                    <div class="espaco"></div>
+                    <div class="espaco"></div>
+
+                    <div class="espaco"></div>
+                    <div class="espaco"></div>
+                    <div class="espaco"></div>
+                    <div class="espaco"></div>
+
+                    <div class="espaco"></div>
+                    <div class="espaco"></div>
+                    <div class="espaco"></div>
+                    <div class="espaco"></div>
+
+                    <div class="espaco"></div>
+                    <div class="espaco"></div>
+                    <div class="espaco"></div>
+                    <div class="espaco"></div>
+
+                </div>
+            </div>
+
+            <div class="area-pecas">
+
+                <h2>Peças</h2>
+                
+                <div id="pecas">
+                    <div class="peca">#</div>
+                    <div class="peca">#</div>
+                    <div class="peca">#</div>
+                    <div class="peca">#</div>
+                </div>
+            </div>    
+        </section>
+            
+    </main> 
 </body>
 </html>
