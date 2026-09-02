@@ -25,7 +25,13 @@
 
                 <h2>Tabuleiro</h2>
 
-                <div id="tabuleiro">
+                 <img
+                    id="preview"
+                    src=""
+                    alt="Pré-visualização da imagem"
+                >
+
+                <div id="tabuleiro" style="display: none;">
 
                     <div class="espaco"></div>
                     <div class="espaco"></div>
@@ -64,5 +70,6 @@
         </section>
             
     </main> 
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
 </body>
 </html>

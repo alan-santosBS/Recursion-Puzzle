@@ -109,3 +109,14 @@ bottom {
     font-size: 30px;
     cursor: pointer;
 }
+
+#preview {
+    width: 512px;
+    height: 512px;
+
+    object-fit: cover;
+
+    display: block;
+
+    border-radius: 8px;
+}
